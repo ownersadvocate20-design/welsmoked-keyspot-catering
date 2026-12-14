@@ -87,7 +87,7 @@ button[type=submit]:hover { background: #b8911f; }
 <p style="text-align:center; margin:1rem 0;"><a href="https://github.com/ownersadvocate20-design/welsmoked-keyspot-catering/blob/main/PRICING.md" target="_blank" style="color:var(--navy); font-weight:600;">View full pricing guide & cost notes →</a></p>
 
   <h2 style="margin-bottom:1rem; color:var(--navy);">Smoked Meats & Filipino Favorites</h2>
-  <p style="margin-bottom:1rem; color:var(--muted); font-size:0.9rem;">Use quick quantity buttons for individual plates, small groups, or large catering orders. Adjust as needed.</p>
+  <p style="margin-bottom:1rem; color:var(--muted); font-size:0.9rem;">Use quick quantity buttons for individual plates, small groups, or large catering orders. Adjust as needed. Quantities show in the unit listed for each item.</p>
   <div class="menu-grid" id="menu">
     <!-- Items populated by JS -->
   </div>
@@ -146,15 +146,15 @@ button[type=submit]:hover { background: #b8911f; }
 
 <script>
 const items = [
-  { id: 'brisket', name: 'Smoked Brisket', desc: 'Slow-smoked 12+ hrs, sliced or chopped. Per lb cooked', price: 24, img: 'https://static01.nyt.com/images/2019/05/29/dining/24brisketrex2/merlin_154954074_34f71fa1-89b5-45b0-adcf-db2e54033f15-threeByTwoLargeAt2X.jpg?format=pjpg&quality=75&auto=webp&disable=upscale' },
-  { id: 'pulled', name: 'Pulled Pork', desc: 'Smoked pork shoulder, tender & juicy. Per lb', price: 16, img: 'https://www.allrecipes.com/thmb/pw_ZOwiiizLlCnovuOHacDVb1Xk=/0x512/filters:no_upscale():max_bytes(150000):strip_icc()/236104-bobs-pulled-pork-on-a-smoker-hero-4x3-bd2d585e1bed4f5ea64028528dab8004.jpg' },
-  { id: 'ribs', name: 'Smoked Ribs', desc: 'Baby back or St. Louis. Full rack (~2.5–3.5 lb)', price: 28, img: 'https://assets.bonappetit.com/photos/592f04858d142570373a5c6b/4:3/w_3588,h_2691,c_limit/0617-monthly-smoked-beef-rib-lau-judy.jpg' },
-  { id: 'chicken', name: 'Smoked Chicken Quarters', desc: 'Seasoned & smoked chicken quarters. Each', price: 18, img: 'https://heygrillhey.com/wp-content/uploads/2021/12/ChickenQuarters-6.jpg' },
-  { id: 'friedrice', name: 'Filipino Fried Rice', desc: 'Authentic garlic rice. Half pan (~12–15 people)', price: 36, img: 'https://cooking.umamidays.com/wp-content/uploads/2025/06/sinangag-fried-rice.jpg' },
-  { id: 'pancit', name: 'Pancit', desc: 'Classic Filipino noodles. Half pan', price: 38, img: 'https://www.foodandwine.com/thmb/Lh2G3zPm-veZAlK2ZJ2sPiJmdRY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/pancit-FT-RECIPE0621-cce43f7fe7d24e42bba4ad9e76f90b30.jpg' },
-  { id: 'adobo', name: 'Chicken Adobo', desc: 'Savory soy-vinegar chicken. Half pan (~12–15)', price: 42, img: 'https://assets.bonappetit.com/photos/58015073cf8577b803cad5de/master/w_800,h_533,c_limit/filipino-chicken-adobo.jpg' },
-  { id: 'sides', name: 'Mac & Cheese / Baked Beans / Coleslaw', desc: 'Choice of side. Half pan', price: 30, img: 'https://static01.nyt.com/images/2020/06/01/dining/macthumb/macthumb-master768-v2.jpg' },
-  { id: 'cheesecake', name: 'Homemade Cheesecake', desc: 'Whole cake — perfect for events', price: 48, img: 'https://www.allrecipes.com/thmb/zbc2nW_7XNchZ0cwZB2ihatBRcU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/276069-homemade-cheesecake-VAT-Beauty-4x3-56fe59996fbe4dba982f5358b2c98afb.jpg' }
+  { id: 'brisket', name: 'Smoked Brisket', desc: 'Slow-smoked 12+ hrs, sliced or chopped. Per lb cooked', price: 22, unit: 'lb', img: 'https://static01.nyt.com/images/2019/05/29/dining/24brisketrex2/merlin_154954074_34f71fa1-89b5-45b0-adcf-db2e54033f15-threeByTwoLargeAt2X.jpg?format=pjpg&quality=75&auto=webp&disable=upscale' },
+  { id: 'pulled', name: 'Pulled Pork', desc: 'Smoked pork shoulder, tender & juicy. Per lb', price: 16, unit: 'lb', img: 'https://www.allrecipes.com/thmb/pw_ZOwiiizLlCnovuOHacDVb1Xk=/0x512/filters:no_upscale():max_bytes(150000):strip_icc()/236104-bobs-pulled-pork-on-a-smoker-hero-4x3-bd2d585e1bed4f5ea64028528dab8004.jpg' },
+  { id: 'ribs', name: 'Smoked Ribs', desc: 'Baby back or St. Louis. Full rack (~2.5–3.5 lb)', price: 32, unit: 'rack', img: 'https://assets.bonappetit.com/photos/592f04858d142570373a5c6b/4:3/w_3588,h_2691,c_limit/0617-monthly-smoked-beef-rib-lau-judy.jpg' },
+  { id: 'chicken', name: 'Smoked Chicken (Whole or Shredded)', desc: 'Seasoned & smoked. Sold by the pound — whole or shredded', price: 15, unit: 'lb', img: 'https://heygrillhey.com/wp-content/uploads/2021/12/ChickenQuarters-6.jpg' },
+  { id: 'friedrice', name: 'Filipino Fried Rice', desc: 'Authentic garlic rice. Half pan (~12–15 people)', price: 42, unit: 'half pan', img: 'https://cooking.umamidays.com/wp-content/uploads/2025/06/sinangag-fried-rice.jpg' },
+  { id: 'pancit', name: 'Pancit', desc: 'Classic Filipino noodles. Half pan', price: 48, unit: 'half pan', img: 'https://www.foodandwine.com/thmb/Lh2G3zPm-veZAlK2ZJ2sPiJmdRY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/pancit-FT-RECIPE0621-cce43f7fe7d24e42bba4ad9e76f90b30.jpg' },
+  { id: 'adobo', name: 'Chicken Adobo', desc: 'Savory soy-vinegar chicken. Half pan (~12–15)', price: 55, unit: 'half pan', img: 'https://assets.bonappetit.com/photos/58015073cf8577b803cad5de/master/w_800,h_533,c_limit/filipino-chicken-adobo.jpg' },
+  { id: 'sides', name: 'Mac & Cheese / Baked Beans / Coleslaw', desc: 'Choice of side. Half pan', price: 35, unit: 'half pan', img: 'https://static01.nyt.com/images/2020/06/01/dining/macthumb/macthumb-master768-v2.jpg' },
+  { id: 'cheesecake', name: 'Homemade Cheesecake', desc: 'Whole cake — perfect for events', price: 48, unit: 'cake', img: 'https://www.allrecipes.com/thmb/zbc2nW_7XNchZ0cwZB2ihatBRcU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/276069-homemade-cheesecake-VAT-Beauty-4x3-56fe59996fbe4dba982f5358b2c98afb.jpg' }
 ];
 
 const menuEl = document.getElementById('menu');
@@ -167,13 +167,13 @@ function renderMenu() {
       <div class="item-content">
         <h3>${item.name}</h3>
         <p style="font-size:0.9rem; color:var(--muted);">${item.desc}</p>
-        <div class="price">$${item.price.toFixed(2)} retail</div>
-        <div class="partner-price">Partner: $${(item.price * 0.85).toFixed(2)}</div>
+        <div class="price">$${item.price.toFixed(2)} / ${item.unit} retail</div>
+        <div class="partner-price">Partner: $${(item.price * 0.85).toFixed(2)} / ${item.unit}</div>
         <div class="qty-presets">
-          <button onclick="setQty('${item.id}', 1)">Individual</button>
-          <button onclick="setQty('${item.id}', 4)">Small (2–4)</button>
-          <button onclick="setQty('${item.id}', 12)">Medium (10–15)</button>
-          <button onclick="setQty('${item.id}', 25)">Large (25+)</button>
+          <button onclick="setQty('${item.id}', 1)">1 ${item.unit}</button>
+          <button onclick="setQty('${item.id}', 4)">Small (4)</button>
+          <button onclick="setQty('${item.id}', 12)">Medium (12)</button>
+          <button onclick="setQty('${item.id}', 25)">Large (25)</button>
         </div>
         <div class="qty">
           <button onclick="changeQty('${item.id}', -1)">−</button>
@@ -209,8 +209,8 @@ function updateCart() {
     if (qty > 0) {
       const line = qty * item.price;
       subtotal += line;
-      html += `<div class="totals"><span>${item.name} × ${qty}</span><span>$${line.toFixed(2)}</span></div>`;
-      summary.push(`${item.name} x${qty} @ $${item.price}`);
+      html += `<div class="totals"><span>${item.name} × ${qty} ${item.unit}</span><span>$${line.toFixed(2)}</span></div>`;
+      summary.push(`${item.name} x${qty} ${item.unit} @ $${item.price}/${item.unit}`);
     }
   });
 
