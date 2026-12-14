@@ -146,6 +146,9 @@ button[type=submit]:hover { background: #b8911f; }
 
 <script>
 const items = [
+  { id: 'combo6', name: 'Family Combo (Serves 6–8)', desc: '2 lbs pulled pork or chicken + 1 side half-pan + Filipino fried rice half-pan. Perfect for smaller gatherings.', price: 149, unit: 'combo', img: 'https://www.allrecipes.com/thmb/pw_ZOwiiizLlCnovuOHacDVb1Xk=/0x512/filters:no_upscale():max_bytes(150000):strip_icc()/236104-bobs-pulled-pork-on-a-smoker-hero-4x3-bd2d585e1bed4f5ea64028528dab8004.jpg' },
+  { id: 'combo12', name: 'Family Combo (Serves 10–15)', desc: '4 lbs mixed smoked meats (pork, chicken, or brisket) + 2 side half-pans + 1 Filipino half-pan (rice or pancit).', price: 279, unit: 'combo', img: 'https://static01.nyt.com/images/2019/05/29/dining/24brisketrex2/merlin_154954074_34f71fa1-89b5-45b0-adcf-db2e54033f15-threeByTwoLargeAt2X.jpg?format=pjpg&quality=75&auto=webp&disable=upscale' },
+  { id: 'combo20', name: 'Family Combo (Serves 16–20)', desc: '6–8 lbs mixed smoked meats + 3 side half-pans + 2 Filipino half-pans. Ideal for larger family or community events.', price: 429, unit: 'combo', img: 'https://assets.bonappetit.com/photos/592f04858d142570373a5c6b/4:3/w_3588,h_2691,c_limit/0617-monthly-smoked-beef-rib-lau-judy.jpg' },
   { id: 'brisket', name: 'Smoked Brisket', desc: 'Slow-smoked 12+ hrs, sliced or chopped. Per lb cooked', price: 22, unit: 'lb', img: 'https://static01.nyt.com/images/2019/05/29/dining/24brisketrex2/merlin_154954074_34f71fa1-89b5-45b0-adcf-db2e54033f15-threeByTwoLargeAt2X.jpg?format=pjpg&quality=75&auto=webp&disable=upscale' },
   { id: 'pulled', name: 'Pulled Pork', desc: 'Smoked pork shoulder, tender & juicy. Per lb', price: 16, unit: 'lb', img: 'https://www.allrecipes.com/thmb/pw_ZOwiiizLlCnovuOHacDVb1Xk=/0x512/filters:no_upscale():max_bytes(150000):strip_icc()/236104-bobs-pulled-pork-on-a-smoker-hero-4x3-bd2d585e1bed4f5ea64028528dab8004.jpg' },
   { id: 'ribs', name: 'Smoked Ribs', desc: 'Baby back or St. Louis. Full rack (~2.5–3.5 lb)', price: 32, unit: 'rack', img: 'https://assets.bonappetit.com/photos/592f04858d142570373a5c6b/4:3/w_3588,h_2691,c_limit/0617-monthly-smoked-beef-rib-lau-judy.jpg' },
@@ -171,9 +174,8 @@ function renderMenu() {
         <div class="partner-price">Partner: $${(item.price * 0.85).toFixed(2)} / ${item.unit}</div>
         <div class="qty-presets">
           <button onclick="setQty('${item.id}', 1)">1 ${item.unit}</button>
-          <button onclick="setQty('${item.id}', 4)">Small (4)</button>
-          <button onclick="setQty('${item.id}', 12)">Medium (12)</button>
-          <button onclick="setQty('${item.id}', 25)">Large (25)</button>
+          <button onclick="setQty('${item.id}', 2)">2</button>
+          <button onclick="setQty('${item.id}', 4)">4</button>
         </div>
         <div class="qty">
           <button onclick="changeQty('${item.id}', -1)">−</button>
